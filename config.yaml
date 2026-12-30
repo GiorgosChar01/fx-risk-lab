@@ -1,0 +1,26 @@
+# Configuration for the FX Risk Lab analysis pipeline.
+# All paths are resolved relative to this file unless absolute.
+
+data:
+  quotes_path: data/ecb_g10_quotes.csv
+  start: null        # e.g. "2000-01-01" to restrict the sample
+  end: null
+
+analytics:
+  rolling_window: 63
+  stress_periods:
+    Global financial crisis: ["2008-09-01", "2009-06-30"]
+    Euro area debt crisis: ["2011-07-01", "2012-09-30"]
+    COVID-19 shock: ["2020-02-19", "2020-04-30"]
+    Inflation and rate shock: ["2022-01-01", "2022-10-31"]
+
+risk:
+  var_window: 500
+  ewma_lambda: 0.94
+  ewma_init: 250
+  fhs_window: 500
+  garch_init: 500
+  garch_refit_every: 252
+  confidence_levels: [0.95, 0.99]
+  risk_budget_lookback: 504
+  plot_start: "2015-01-01"

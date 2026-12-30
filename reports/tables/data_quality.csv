@@ -1,0 +1,12 @@
+check,value
+Business days in sample,"7,168"
+First observation,1999-01-04
+Last observation,2026-12-30
+Currencies (vs USD),9
+Missing raw quotes,0
+Duplicate dates,0
+Non-positive quotes,0
+Missing daily returns,0
+Zero daily returns,64
+Longest constant-price run (days),1
+Largest absolute daily move,16.16%
